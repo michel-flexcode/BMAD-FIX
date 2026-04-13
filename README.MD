@@ -22,7 +22,7 @@ No dependencies. No configuration. Just run it.
 npx bmad-method install
 
 # Step 2 — Download and run the fix
-curl -fsSL https://raw.githubusercontent.com/michel-flexcode/bmad-copilot-agents/main/bmad-gen-agents.js | node
+curl -fsSL https://raw.githubusercontent.com/michel-flexcode/BMAD-FIX/main/bmad-gen-agents.js | node
 
 # Step 3 — Reload VS Code
 # Ctrl+Shift+P → "Reload Window"
